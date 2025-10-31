@@ -1,0 +1,283 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+ 
+.header{
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(99, 174, 190, 0.7),#b1accee6, #a9b480cc ), url('../images/banner.png');
+    background-color: black;
+    background-size :cover;    
+    background-position: center;
+ }
+
+ nav{
+    display: flex;
+    padding: 2%  6%;
+    justify-content:space-between;
+    align-items: center;    
+ }
+
+ img{
+    width: 150px;
+ }
+
+ .nav-link{
+      flex: 1;
+      text-align: right;
+ }
+
+ .nav-link ul li{
+      list-style: none;
+      display: inline-block;
+      padding: 8px 12px;
+      position: relative;
+ }
+
+ .nav-link ul li a{
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+ }
+
+ .nav-link ul li:hover::after{
+     content: '';
+     width: 0;
+     height: 5px;
+     background-color: red;
+     display: block;
+     margin: auto;
+     transition: 0.5s;
+     width: 100%;
+ }
+
+ 
+
+ .textbox{
+     width: 90%;
+     color: #fff;
+     top: 50px;
+     left: 50px;
+     text-align: center;
+
+ }
+
+ .textbox h1{
+     font-size: 60px;
+ }
+ 
+ .textbox p{
+     margin: 10px;
+     font-size: 14px;
+     color: #fff;
+     text-align: center;
+ }
+
+ .hero-btn{
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 12px 34px;
+    font-size: 15px;
+    font-weight: bold;
+    position: relative;
+    background: transparent;
+    cursor: pointer;
+ }
+
+ .hero-btn:hover{
+    background: rgb(6, 3, 12);
+    border: 2px rgba(102, 55, 55, 0.568) solid;
+    transition: 2s;
+ }
+  
+
+ .courses{
+     margin: auto;
+    text-align: center;
+    padding-top: 50px;
+    background-color: white;
+  }
+
+h1{
+    font-size: 30px;
+    font-weight: 300;
+}
+
+p{
+    color: #332e2e;
+    font-weight: 100;
+    font-size: 20px;
+   }
+
+.course-container{
+    padding: 25px;
+    display: flex; 
+    gap: 20px;
+ }
+
+.course-box{
+background-color: rgb(238, 211, 215);
+box-shadow: 5px 8px rgba(49, 182, 78, 0.05);
+padding: 25px;
+
+}
+
+.course-box:hover{
+    background-color: #c25769;
+}
+
+.course-box:active{
+    background-color: yellow;
+}
+
+/*
+    campus style
+*/
+.campus{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+ }
+
+.campus-row{
+    padding: 25px;
+    gap: 30px;
+    display: flex;
+ }
+
+.campus-column{
+    flex-basis: 32%;
+    border-radius: 30%;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+   }
+
+  .campus-column img{
+    width: 70%;
+   }
+ 
+.layer{
+    background-color: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0%;
+    left:  0%;
+    transition: 0.5s;
+}
+
+.layer:hover{
+    background-color: rgb(224, 93, 207);
+}
+
+.layer h3{
+    width: 100%;
+    text-align: center;
+    font-weight: 100;
+    font-size: 25px;  
+    color: #161414;
+    top: 50%;
+    position: absolute;
+}
+
+
+ 
+@keyframes moveUpToMiddle{
+    from{
+        top: 100%; /* start from bottom*/
+        opacity: 0;
+    }
+    to {
+        top: 50%; /* End in the Middle */
+        opacity: 1;
+    }
+} 
+
+.facilities{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 50px;
+}
+
+.facilities img{
+    width: 90%;
+    border-radius: 20%;
+    height: auto;
+} 
+
+.facility-row{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 20px;
+  }
+
+
+.facility-col{
+    flex-basis: 30%;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 10px rgb(145, 122, 122);
+    background-color:#9b9898;
+  }
+
+   
+  .facility-col img:hover{
+    width: 80%; 
+    transition: 0.2s;
+    background-color:transparent;
+ }
+ 
+   
+ @media(max-width : 700px){
+    .textbox h1{
+        font-size: 20px;
+    }
+
+    .nav-link ul li{
+        display: block;
+        position: flex;
+    }
+
+    .nav-link {
+         
+        position:fixed ;
+        background-color: #963f55;
+        height: 100vh;
+        width: 200px;
+        top: 0;
+        right: -200px;
+
+        
+        text-align: left;
+        z-index: 2;
+    }
+
+    nav .fa-solid{
+        display: block;
+        margin: 10px;
+        color:#ffffff;
+        font-size: 24px;
+        cursor: pointer;
+        z-index: 2;
+        right: 0;
+        text-align: left;
+    }
+
+     .foot{
+        height: 50px;
+        background-color: #888282;
+        color: white;
+        text-align: center;
+     }
+ }
+
+  

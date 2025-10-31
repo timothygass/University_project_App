@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    
+    <header class="header">
+
+        <nav class="navbar">
+            <a href="index.html">
+                <img src="/images/logo.png" alt="">
+            </a>
+
+            <div class="nav-link" id="nav-link">
+            <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">BLOG</a></li>
+                    <li><a href="#">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars" onclick="showMenu()"></i> 
+         </nav>
+
+        <div class="textbox">
+            <h1>World Biggest University</h1>
+            <p>Making Website is now one of the world. You just need to learn HTML, CSS ,JavaScript and you are good to go. </p>
+            <a href="" class="hero-btn">Visit Us Know Here </a>
+        </div>
+    </header>
+
+    <!--Courses we offer-->
+    <section class="courses">
+        <h1>Courses we offer</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+        <div class="course-container">
+<!--for Intermediate-->            
+            <div class="course-box">
+                <h3>Intermediate</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro maxime nisi sequi, corporis, et quae necessitatibus?</p>                
+            </div>
+<!--for Degree -->
+            <div class="course-box">
+                <h3>Degree</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsam odio deleniti doloribus adipisci magni distinct.</p>
+             </div>
+<!-- PostGraduate-->
+            <div class="course-box">
+                <h3>Post Graduate</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos exercitationem esse deleniti quisquam?</p>                
+            </div>
+        </div>
+    </section>
+
+    <section class="campus">
+        <h1>Our Global Campus</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    
+        <div class="campus-row">
+
+            <div class="campus-column">
+                <img src="images/london.png" alt="">   
+                    <div class="layer">
+                     <h3>LONDON</h3>
+                    </div>
+            </div> 
+
+            <div class="campus-column">
+                <img src="images/newyork.png" alt="">   
+                    <div class="layer">
+                     <h3>NEW YORK</h3>
+                    </div>
+            </div>
+            
+            <div class="campus-column">
+                <img src="images/washington.png" alt="">   
+                    <div class="layer">
+                     <h3>WASHINGTON</h3>
+                    </div>
+            </div> 
+
+        </div>
+    </section>
+
+    <section class="facilities">
+        <h1>Our Facility</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+        <!--Facility 1-->
+        <div class="facility-row">
+            <div class="facility-col">
+                <img src="/images/basketball.png" alt="">
+                <h3>
+                    Largest Play Ground
+                </h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.harum</p>
+            </div>
+
+        <!--Facility 2-->
+             <div class="facility-col">
+                <img src="/images/library.png" alt="">
+                <h3>
+                    World Class Library
+                </h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.harum</p>
+            </div>
+ 
+        <!--Facility 3-->
+             <div class="facility-col">
+                <img src="/images/cafeteria.png" alt="">
+                <h3>
+                    Tasty and Healthy Food... 
+                </h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.harum</p>
+            </div>
+        </div>
+
+     </section>
+
+
+
+
+    <script>
+        var navLinks = document.getElementById("nav-link");
+
+        function showMenu(){
+             navLinks.style.right = "0px";  
+        }
+
+        function hideMenu(){
+             navLinks.style.right = "-200px";  
+        }
+    </script>
+</body> 
+
+<footer>
+    <div style="background-color: rgb(131, 117, 117); text-align: center; height: 50px;">
+            &copy;2025 Eduford All rights reserved. <br>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-youtube"></i>
+     </div>
+</footer>
+</html>
